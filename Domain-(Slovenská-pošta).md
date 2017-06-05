@@ -9,4 +9,4 @@ Links:
 * more details on request - [contacts to Slovenská pošta](http://www.posta.sk/en/contacts/contacts).
   
   
-[1] - Note: electronic posting room of post office can receive digital signature only in this form. This form is not in compliance with current legislation!
+[1] Note: electronic posting room of post office can receive digital signature only in this form. This form is not in compliance with current legislation!
