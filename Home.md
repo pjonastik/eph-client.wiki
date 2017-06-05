@@ -1,5 +1,5 @@
 # Basic information
-This project was created as diploma thesis and here is abstract from it:
+This project was created as diploma thesis and here is abstract from it:  
 "Our diploma thesis deals with the development of OS Linux programming tool, which
 can sign a posting sheet and subsequently send it through the communication interface
 to the electronic filing room. Created electronic signature must be in compliance with
