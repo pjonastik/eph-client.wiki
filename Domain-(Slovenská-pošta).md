@@ -5,8 +5,5 @@ Goal of application is sign and send posting sheet to electronic posting room. A
 Links:
 * [external ECP client (SK: externý klient EKP)](http://ekp.posta.sk/pps/registrationweb/)  
 * electronic posting sheet ([SK](https://www.posta.sk/subory/38646/technicke-parametre-na-vytvorenie-xml-suboru.pdf), [EN](http://www.posta.sk/en/files/37076/technical-parameters-eposting-sheet.pdf))
-* EN: electronic posting sheet (doc)
 * technical specifications of used electronic signature ([v1.0](https://www.ditec.sk/ep/signature_formats/xades_zep_data_signatures/v1.0/index.html), [v1.1](https://www.ditec.sk/ep/signature_formats/xades_zep_data_signatures/v1.1/index.html))
-
-
-- more details about posting sheet here.
+* more details on request - [contacts to Slovenská pošta](http://www.posta.sk/en/contacts/contacts).
