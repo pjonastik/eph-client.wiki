@@ -1,4 +1,4 @@
-# Basic information
+# Introduction
 This project was created as diploma thesis and here is abstract from it:  
 
 "_Our diploma thesis deals with the development of OS Linux programming tool, which_
