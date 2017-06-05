@@ -1,3 +1,3 @@
-[home](https://github.com/pjonastik/eph-client/wiki)  
+[basic info](https://github.com/pjonastik/eph-client/wiki)  
 important links  
 design
